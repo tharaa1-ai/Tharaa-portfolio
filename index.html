@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tharaa Ibrahim · Product Designer</title>
+<meta name="description" content="Product designer in SaaS and ERP. Complex rules, simple screens.">
+<meta property="og:title" content="Tharaa Ibrahim · Product Designer">
+<meta property="og:description" content="Product designer in SaaS and ERP. Complex rules, simple screens.">
+<meta name="theme-color" content="#0A0B12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=JetBrains+Mono:wght@400;500&family=Syne:wght@700&display=swap">
+<style>:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;background:#0A0B12;color:#ECEDF5}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="root"></div>
+<script>
+fetch('/content/site.json', { cache: 'no-cache' })
+  .then(function (r) { return r.json(); })
+  .then(function (d) {
+    var s = document.createElement('script'); s.type = 'application/json'; s.id = 'data'; s.textContent = JSON.stringify(d); document.body.appendChild(s);
+    var a = document.createElement('script'); a.src = '/app.js'; document.body.appendChild(a);
+  })
+  .catch(function () { document.getElementById('root').textContent = 'The page could not load. Please refresh.'; });
+</script>
+</body>
+</html>

@@ -1,0 +1,276 @@
+{
+  "v": 1,
+  "profile": {
+    "name": "Tharaa Ibrahim",
+    "role": "Product Designer · SaaS & ERP",
+    "headline": "complex rules, *simple screens*.",
+    "sub": "Product designer in SaaS and ERP. I turn accounting and compliance requirements into flows people can actually use.",
+    "location": "Cairo, Egypt",
+    "email": "tharaaelmagraby@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/tharaa-ibrahim-ui-ux",
+    "behance": "https://www.behance.net/tharaa-ibrahim-",
+    "photo": "/images/portrait.webp",
+    "chips": [
+      "figma",
+      "design systems",
+      "saas & erp"
+    ],
+    "about": "I'm a product designer who starts with the *business rules*, not the pixels. For 4+ years I've designed SaaS and ERP products: accounting, compliance and e-invoicing flows, design systems, and AI-assisted workflows that leave more time for the problem itself.",
+    "available": true
+  },
+  "stats": [
+    {
+      "value": "4+",
+      "label": "years designing SaaS & ERP"
+    },
+    {
+      "value": "50+",
+      "label": "projects delivered at EYouth"
+    },
+    {
+      "value": "30%",
+      "label": "retention uplift at EYouth"
+    },
+    {
+      "value": "~50%",
+      "label": "faster tasks with Figma MCP + Claude"
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Mobile Design System",
+      "org": "iZam",
+      "role": "Owner",
+      "year": "2025",
+      "domain": "Design system",
+      "summary": "Owned the mobile design system for the ERP product.",
+      "problem": "",
+      "decisions": [],
+      "outcome": "",
+      "tags": [
+        "Design system",
+        "Mobile"
+      ],
+      "cover": "",
+      "link": "",
+      "sections": [],
+      "published": true
+    },
+    {
+      "id": "p2",
+      "title": "Token-based SaaS Design System",
+      "org": "iZam",
+      "role": "Contributor",
+      "year": "2025",
+      "domain": "Design system",
+      "summary": "Contributed to a token-based design system for the SaaS product.",
+      "problem": "",
+      "decisions": [],
+      "outcome": "",
+      "tags": [
+        "Tokens",
+        "SaaS"
+      ],
+      "cover": "",
+      "link": "",
+      "sections": [],
+      "published": true
+    },
+    {
+      "id": "p3",
+      "title": "AI-assisted design workflow",
+      "org": "iZam",
+      "role": "Product Designer",
+      "year": "2025",
+      "domain": "Workflow",
+      "summary": "I connected our token-based design system to Claude through Figma MCP. Design tasks now take about half the time, and I spend the saved time on the business side of each feature.",
+      "problem": "",
+      "decisions": [
+        "Built the design system on tokens first, so every color, type style and spacing value has a name a tool can read",
+        "Connected the design system to Figma MCP, so Claude works with our real components and tokens",
+        "Use Claude to produce designs faster from the design system",
+        "Started building AI-made interactive prototypes of my flows to use when delivering design tasks"
+      ],
+      "outcome": "About 50% less time per design task, and more time to think through business requirements.",
+      "tags": [
+        "Figma MCP",
+        "Claude",
+        "Design tokens",
+        "AI workflow"
+      ],
+      "cover": "",
+      "link": "",
+      "sections": [],
+      "published": true
+    },
+    {
+      "id": "p4",
+      "title": "Compliance & accounting features",
+      "org": "iZam",
+      "role": "Product Designer",
+      "year": "2025",
+      "domain": "ERP",
+      "summary": "E-invoicing, VAT, tax declarations, cost sheet reports, statements, price lists and fixed asset opening balances.",
+      "problem": "",
+      "decisions": [],
+      "outcome": "",
+      "tags": [
+        "E-invoicing",
+        "VAT",
+        "Accounting"
+      ],
+      "cover": "",
+      "link": "",
+      "sections": [],
+      "published": true
+    },
+    {
+      "id": "p5",
+      "title": "EYouth Learning Platform",
+      "org": "EYouth",
+      "role": "UX/UI Designer",
+      "year": "2022–2025",
+      "domain": "EdTech",
+      "summary": "",
+      "problem": "",
+      "decisions": [],
+      "outcome": "",
+      "tags": [],
+      "cover": "",
+      "link": "",
+      "sections": [],
+      "published": false
+    },
+    {
+      "id": "p6",
+      "title": "ITEDA Learning Dashboard",
+      "org": "EYouth",
+      "role": "UX/UI Designer",
+      "year": "2023",
+      "domain": "EdTech",
+      "summary": "",
+      "problem": "",
+      "decisions": [],
+      "outcome": "",
+      "tags": [],
+      "cover": "",
+      "link": "",
+      "sections": [],
+      "published": false
+    },
+    {
+      "id": "p7",
+      "title": "UNESCO PAT",
+      "org": "EYouth",
+      "role": "UX/UI Designer",
+      "year": "2023",
+      "domain": "EdTech",
+      "summary": "",
+      "problem": "",
+      "decisions": [],
+      "outcome": "",
+      "tags": [],
+      "cover": "",
+      "link": "",
+      "sections": [],
+      "published": false
+    }
+  ],
+  "experience": [
+    {
+      "id": "e1",
+      "org": "iZam (Daftra ERP)",
+      "role": "Product Designer",
+      "period": "Jan 2025 – Present",
+      "bullets": [
+        "Own the mobile design system and run UX reviews",
+        "Design compliance and accounting flows for the SaaS ERP",
+        "Connected the design system to Figma MCP and Claude, cutting task time by about half"
+      ]
+    },
+    {
+      "id": "e2",
+      "org": "EYouth",
+      "role": "UX/UI Designer",
+      "period": "Oct 2022 – Jan 2025",
+      "bullets": [
+        "Delivered 50+ projects",
+        "Contributed to a 30% retention uplift"
+      ]
+    },
+    {
+      "id": "e3",
+      "org": "Coding Factory",
+      "role": "UX/UI Designer",
+      "period": "Apr 2022 – Apr 2023",
+      "bullets": []
+    }
+  ],
+  "skills": [
+    {
+      "group": "Product & Business",
+      "items": [
+        "Product thinking",
+        "UX research",
+        "Requirements analysis"
+      ]
+    },
+    {
+      "group": "Design",
+      "items": [
+        "Design systems",
+        "Design tokens",
+        "Prototyping"
+      ]
+    },
+    {
+      "group": "AI-Assisted Design",
+      "items": [
+        "Figma MCP",
+        "Claude"
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": [
+        "Figma"
+      ]
+    },
+    {
+      "group": "Development",
+      "items": [
+        "HTML",
+        "CSS"
+      ]
+    }
+  ],
+  "credentials": [
+    "B.Sc., Ain Shams University, 2016",
+    "Figma course, Udemy, 2025",
+    "Digital Egypt Pioneers, 2025",
+    "UX Researcher, Udacity, 2022",
+    "Google UX, 2021",
+    "Web Design / Node.js, NTI, 2021"
+  ],
+  "copy": {
+    "ctaPrimary": "Get in touch",
+    "ctaSecondary": "View work",
+    "showBanner": true,
+    "bannerLeft": "simple",
+    "bannerRight": "complex",
+    "bannerNote": "One thread. Every rule, edge case and request on the right.",
+    "bannerHint": "Drag the line to untangle it →",
+    "workKicker": "✦ Selected work",
+    "workTitle": "Complex workflows, made simple.",
+    "workCount": "4",
+    "expKicker": "✦ Experience",
+    "expTitle": "Where I've worked.",
+    "expCount": "3",
+    "skillsKicker": "✦ Skills",
+    "skillsTitle": "What I bring to a team.",
+    "contactTitle": "Let's work together.",
+    "contactText": "Open to product design roles where design sits close to the business.",
+    "footer": "Made by"
+  }
+}

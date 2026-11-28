@@ -1,0 +1,124 @@
+# Dashboard for the portfolio. Open https://YOUR-DOMAIN/admin
+backend:
+  name: github
+  repo: tharaa1-ai/Tharaa-portfolio
+  branch: main
+
+site_url: https://YOUR-DOMAIN               # <-- change after you connect the domain
+media_folder: images
+public_folder: /images
+
+collections:
+  - name: site
+    label: Portfolio
+    editor: { preview: false }
+    files:
+      - name: content
+        label: All content
+        file: content/site.json
+        format: json
+        fields:
+          - { name: v, label: Version, widget: hidden, default: 1 }
+
+          - name: profile
+            label: Profile
+            widget: object
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: role, label: Role line, widget: string, required: false }
+              - { name: headline, label: Headline, widget: string, hint: "Wrap words in *asterisks* to color them." }
+              - { name: sub, label: Intro, widget: text, required: false }
+              - { name: about, label: About paragraph, widget: text, required: false, hint: "Wrap words in *asterisks* to underline them." }
+              - { name: chips, label: Chips above the headline, widget: list, required: false }
+              - { name: photo, label: Portrait, widget: image, required: false }
+              - { name: available, label: Show "Open to opportunities", widget: boolean, default: false }
+              - { name: email, label: Email, widget: string, required: false }
+              - { name: location, label: Location, widget: string, required: false }
+              - { name: linkedin, label: LinkedIn URL, widget: string, required: false }
+              - { name: behance, label: Behance URL, widget: string, required: false }
+
+          - name: copy
+            label: Page text
+            widget: object
+            collapsed: true
+            fields:
+              - { name: ctaPrimary, label: Main button, widget: string, required: false }
+              - { name: ctaSecondary, label: Second button, widget: string, required: false }
+              - { name: showBanner, label: Show the animated banner, widget: boolean, default: true }
+              - { name: bannerLeft, label: Banner label left, widget: string, required: false }
+              - { name: bannerRight, label: Banner label right, widget: string, required: false }
+              - { name: bannerNote, label: Banner caption, widget: string, required: false }
+              - { name: bannerHint, label: Banner hint, widget: string, required: false }
+              - { name: workKicker, label: Work small label, widget: string, required: false }
+              - { name: workTitle, label: Work heading, widget: string, required: false }
+              - { name: workCount, label: Projects shown before "Show all", widget: string, default: "4" }
+              - { name: expKicker, label: Experience small label, widget: string, required: false }
+              - { name: expTitle, label: Experience heading, widget: string, required: false }
+              - { name: expCount, label: Roles shown before "Show all", widget: string, default: "3" }
+              - { name: skillsKicker, label: Skills small label, widget: string, required: false }
+              - { name: skillsTitle, label: Skills heading, widget: string, required: false }
+              - { name: contactTitle, label: Contact heading, widget: string, required: false }
+              - { name: contactText, label: Contact text, widget: text, required: false }
+              - { name: footer, label: Footer text before your name, widget: string, required: false }
+
+          - name: stats
+            label: Numbers
+            widget: list
+            summary: "{{fields.value}} {{fields.label}}"
+            fields:
+              - { name: value, label: Value, widget: string }
+              - { name: label, label: Label, widget: string }
+
+          - name: projects
+            label: Projects
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: id, label: Short ID, widget: string, hint: "Unique, no spaces, e.g. p8. Used in the project link." }
+              - { name: published, label: Show on the site, widget: boolean, default: false }
+              - { name: title, label: Title, widget: string }
+              - { name: org, label: Organization, widget: string, required: false }
+              - { name: role, label: Your role, widget: string, required: false }
+              - { name: year, label: Period, widget: string, required: false }
+              - { name: domain, label: Domain tag, widget: string, required: false }
+              - { name: summary, label: Summary, widget: text, required: false }
+              - { name: cover, label: Card image, widget: image, required: false }
+              - { name: tags, label: Tags, widget: list, required: false }
+              - { name: problem, label: Context, widget: text, required: false }
+              - { name: decisions, label: What I did, widget: list, required: false, field: { name: item, label: Point, widget: string } }
+              - { name: outcome, label: Outcome, widget: text, required: false }
+              - { name: link, label: "Link (https, optional)", widget: string, required: false }
+              - name: sections
+                label: Case study sections
+                widget: list
+                max: 3
+                required: false
+                summary: "{{fields.title}}"
+                fields:
+                  - { name: title, label: Section title, widget: string, required: false }
+                  - { name: layout, label: Images, widget: select, options: [ { label: "Before & after", value: pair }, { label: "One image", value: single } ], default: pair }
+                  - { name: text, label: Text, widget: text, required: false, hint: "Under the images for Before & after, beside the image for One image. A new line starts a new paragraph." }
+                  - { name: before, label: Before image, widget: image, required: false }
+                  - { name: after, label: After image, widget: image, required: false }
+                  - { name: image, label: Single image, widget: image, required: false }
+
+          - name: experience
+            label: Experience
+            widget: list
+            summary: "{{fields.role}} · {{fields.org}}"
+            fields:
+              - { name: id, label: Short ID, widget: string }
+              - { name: role, label: Role, widget: string }
+              - { name: org, label: Organization, widget: string }
+              - { name: period, label: Period, widget: string }
+              - { name: bullets, label: Highlights, widget: list, required: false, field: { name: item, label: Point, widget: string } }
+
+          - name: skills
+            label: Skill groups
+            widget: list
+            summary: "{{fields.group}}"
+            fields:
+              - { name: group, label: Group, widget: string }
+              - { name: items, label: Items, widget: list }
+
+          - { name: credentials, label: Education and certifications, widget: list, field: { name: item, label: Item, widget: string } }
