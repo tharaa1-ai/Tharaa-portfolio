@@ -1,10 +1,10 @@
-# Dashboard for the portfolio. Open https://YOUR-DOMAIN/admin
+# Dashboard for the portfolio. Open https://YOUR-SITE/admin
 backend:
   name: github
   repo: tharaa1-ai/Tharaa-portfolio
   branch: main
+  auth_endpoint: api/auth
 
-site_url: https://YOUR-DOMAIN               # <-- change after you connect the domain
 media_folder: images
 public_folder: /images
 

@@ -5,7 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Portfolio Dashboard</title>
+<script>window.CMS_MANUAL_INIT = true;</script>
 <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
 </head>
-<body></body>
+<body>
+<script>
+  // Sign-in runs through this site's own /api, so it works on any address the site is served from.
+  CMS.init({ config: { backend: { name: 'github', repo: 'tharaa1-ai/Tharaa-portfolio', branch: 'main', base_url: location.origin, auth_endpoint: 'api/auth' } } });
+</script>
+</body>
 </html>
