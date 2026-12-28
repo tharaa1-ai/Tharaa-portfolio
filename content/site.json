@@ -59,23 +59,51 @@
   "projects": [
     {
       "domain": "Design system",
-      "org": "iZam",
-      "summary": "Owned the mobile design system for the ERP product.",
+      "org": "SaaS ERP",
+      "summary": "Four mobile apps kept rebuilding the same parts by hand. I audited the mobile design system, turned the gaps into a plan, and rebuilt it around tokens, real app needs and ready-made templates.",
       "published": true,
-      "sections": [],
-      "outcome": "",
+      "sections": [
+        {
+          "title": "From audit to plan",
+          "text": "I compared the system with four shipped apps and the web design system, and listed every gap with evidence: duplicate sets, wrong bindings, components rebuilt locally.\nEach problem got a fix, a type and a priority, so the team could see the order and why.",
+          "image": "images/mobile-ds/audit.png",
+          "layout": "single"
+        },
+        {
+          "title": "Tokens first, then components",
+          "text": "Components bound raw values or the web system's variables, so nothing switched for Arabic or tablet. Now every value goes primitive → semantic → component, and modes handle device and language.\nA new component only needs its own small token group.",
+          "image": "images/mobile-ds/tokens.png",
+          "layout": "single"
+        },
+        {
+          "title": "Templates for what apps repeat",
+          "text": "I counted the screens across three apps. Forms, lists, filters and detail pages made up most of them.\nSheets became six patterns (sort, filter, date range, selection, actions, confirm) in mobile, tablet and RTL. Lists and details became page templates; forms come next.",
+          "image": "images/mobile-ds/templates.png",
+          "layout": "single"
+        }
+      ],
+      "outcome": "Buttons, sheets and the new components run on mobile tokens only, with no web-system variables left, and every new part works in Arabic. The most repeated screens now start from a template or a sheet pattern instead of a blank frame. After rollout I'd track detached components and unstyled text in the apps.",
       "role": "Owner",
-      "decisions": [],
-      "cover": "",
+      "decisions": [
+        "Audited the system against four apps and the web system, and turned 33 problems into one prioritised plan with a task for each",
+        "Rebuilt tokens in three layers (primitive, semantic, component) under one naming rule, with Mobile / Tablet and English / Arabic modes",
+        "Cut four button sets to two, gave each type its own tint, and added Ghost and an X-Small size with a 44 px touch area",
+        "Built the parts apps kept redrawing: Search, Entity Header, Toast, Empty State with an illustration library, and a Date Picker with ranges and RTL",
+        "Counted the screens apps repeat most and built sheet patterns and page templates for them",
+        "Set the rules that keep it clean: deprecate before delete, one docs template on every page, a monthly changelog"
+      ],
+      "cover": "images/mobile-ds/cover.jpg",
       "title": "Mobile Design System",
       "tags": [
         "Design system",
-        "Mobile"
+        "Tokens",
+        "Mobile",
+        "RTL"
       ],
       "link": "",
       "id": "p1",
-      "year": "2025",
-      "problem": ""
+      "year": "2026",
+      "problem": "The system had four button sets that looked almost the same, 43 paint styles sitting next to the variables, and components bound to the web system's tokens, so Arabic and tablet didn't switch. Designers couldn't find what they needed and built it locally: in one app, 73% of the text had no style."
     },
     {
       "domain": "Design system",
