@@ -35,7 +35,7 @@
     "contactTitle": "Let's work together.",
     "footer": "Made by",
     "expTitle": "Where I've worked.",
-    "workCount": "4",
+    "workCount": "5",
     "bannerNote": "One thread. Every rule, edge case and request on the right."
   },
   "stats": [
@@ -144,6 +144,52 @@
       "id": "p4",
       "year": "2025",
       "problem": ""
+    },
+    {
+      "domain": "ERP",
+      "org": "SaaS ERP",
+      "role": "Product Designer",
+      "year": "2026",
+      "published": true,
+      "id": "p8",
+      "title": "FIFO inventory costing",
+      "summary": "A cloud ERP moved from average cost to FIFO, so cost now depended on which batch a piece came from. I made that cost traceable and consistent on every screen.",
+      "tags": [
+        "Inventory costing",
+        "Reports",
+        "Data visualization"
+      ],
+      "cover": "images/fifo/cover.jpg",
+      "link": "",
+      "problem": "With FIFO, one sale can take pieces from several batches at different costs. Accountants had to answer three questions: where did this cost come from, what will the next sales cost, and do the numbers agree on every screen?",
+      "decisions": [
+        "Followed one product's numbers through every screen with sample data, and found the gaps the requirements missed",
+        "Showed which batches each sale used, one click from the document",
+        "Designed a chart where height is pieces left and color is the cost change, with a table toggle for exact figures",
+        "Put every cost adjustment on its own row under its batch, so report totals always add up",
+        "Designed for lots, expiry dates, serial numbers, negative stock and Arabic RTL"
+      ],
+      "outcome": "Numbers that reconcile on every screen, and gaps closed before development. Handed to development; after release I'll track time to answer a cost question and cost-related support tickets.",
+      "sections": [
+        {
+          "title": "One product, many costs",
+          "text": "With FIFO, stock sits in layers, one per receipt, each with its own cost. A sale takes from the oldest layer first, so a sale of 8 pieces can carry two different costs.\nI made each sale show which layers it used, right from the document.",
+          "image": "images/fifo/layers.png",
+          "layout": "single"
+        },
+        {
+          "title": "A chart you read at a glance",
+          "text": "The next layers decide the next costs. Column height shows pieces left; color shows the cost change from the layer before: red higher, green lower, grey the same.\nI tried value bars and a cut axis first. Both hid or exaggerated the changes.",
+          "image": "images/fifo/chart.png",
+          "layout": "single"
+        },
+        {
+          "title": "Every change sits on its layer",
+          "text": "A cost adjustment that belonged to no layer made the report and the history disagree. Now each adjustment is its own row under its layer, in date order with the sales.\nSales before it keep the old cost. Sales after it use the new one.",
+          "image": "images/fifo/report.png",
+          "layout": "single"
+        }
+      ]
     },
     {
       "domain": "EdTech",
