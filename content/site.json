@@ -90,7 +90,8 @@
         "Cut four button sets to two, gave each type its own tint, and added Ghost and an X-Small size with a 44 px touch area",
         "Built the parts apps kept redrawing: Search, Entity Header, Toast, Empty State with an illustration library, and a Date Picker with ranges and RTL",
         "Counted the screens apps repeat most and built sheet patterns and page templates for them",
-        "Set the rules that keep it clean: deprecate before delete, one docs template on every page, a monthly changelog"
+        "Set the rules that keep it clean: deprecate before delete, one docs template on every page, a monthly changelog",
+        "Connected the system to Figma MCP, so Claude builds new screens from its real components and tokens, and every future project starts faster"
       ],
       "cover": "images/mobile-ds/cover.jpg",
       "title": "Mobile Design System",
@@ -98,7 +99,8 @@
         "Design system",
         "Tokens",
         "Mobile",
-        "RTL"
+        "RTL",
+        "AI-assisted"
       ],
       "link": "",
       "id": "p1",
@@ -108,17 +110,23 @@
     {
       "domain": "Design system",
       "org": "iZam",
-      "summary": "Contributed to a token-based design system for the SaaS product.",
+      "summary": "I helped build a token-based design system for a SaaS ERP, then connected it to Claude through Figma MCP. Design tasks now take about half the time, and I spend the saved time on the business side of each feature.",
       "published": true,
       "sections": [],
-      "outcome": "",
+      "outcome": "About 50% less time per design task, and more time to think through business requirements.",
       "role": "Contributor",
-      "decisions": [],
+      "decisions": [
+        "Built the design system on tokens first, so every color, type style and spacing value has a name a tool can read",
+        "Connected the design system to Figma MCP, so Claude works with our real components and tokens",
+        "Use Claude to produce designs faster from the design system"
+      ],
       "cover": "",
       "title": "Token-based SaaS Design System",
       "tags": [
-        "Tokens",
-        "SaaS"
+        "Design tokens",
+        "SaaS",
+        "Figma MCP",
+        "Claude"
       ],
       "link": "",
       "id": "p2",
@@ -129,7 +137,7 @@
       "domain": "Workflow",
       "org": "iZam",
       "summary": "I connected our token-based design system to Claude through Figma MCP. Design tasks now take about half the time, and I spend the saved time on the business side of each feature.",
-      "published": true,
+      "published": false,
       "sections": [],
       "outcome": "About 50% less time per design task, and more time to think through business requirements.",
       "role": "Product Designer",
@@ -160,13 +168,16 @@
       "sections": [],
       "outcome": "",
       "role": "Product Designer",
-      "decisions": [],
+      "decisions": [
+        "Built interactive prototypes of the flows with Claude for handoff, so product and development understood the idea without long explanations or extra meetings"
+      ],
       "cover": "",
       "title": "Compliance & accounting features",
       "tags": [
         "E-invoicing",
         "VAT",
-        "Accounting"
+        "Accounting",
+        "AI-assisted"
       ],
       "link": "",
       "id": "p4",
@@ -185,7 +196,8 @@
       "tags": [
         "Inventory costing",
         "Reports",
-        "Data visualization"
+        "Data visualization",
+        "AI-assisted"
       ],
       "cover": "images/fifo/cover.jpg",
       "link": "",
@@ -195,7 +207,8 @@
         "Showed which batches each sale used, one click from the document",
         "Designed a chart where height is pieces left and color is the cost change, with a table toggle for exact figures",
         "Put every cost adjustment on its own row under its batch, so report totals always add up",
-        "Designed for lots, expiry dates, serial numbers, negative stock and Arabic RTL"
+        "Designed for lots, expiry dates, serial numbers, negative stock and Arabic RTL",
+        "Built an interactive prototype of the costing flow with Claude for handoff, so the team could see how cost moves between screens without long explanations or extra meetings"
       ],
       "outcome": "Numbers that reconcile on every screen, and gaps closed before development. Handed to development; after release I'll track time to answer a cost question and cost-related support tickets.",
       "sections": [
